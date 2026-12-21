@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>여수·순천·광양 가게 홍보 제작 &amp; 광고 세팅 | 오오라이 홍보제작</title>
+<meta name="description" content="여수·순천·광양 사장님을 위한 가게 홍보 제작·광고 세팅 도우미. 카드뉴스·쇼츠 제작 3만 원, 제작+광고 세팅 대행 5만 원, 월 정기 관리(주 1회·월 4회) 12만 원. 카카오톡 오픈채팅으로 편하게 문의하세요.">
+<meta name="theme-color" content="#FFF6EC">
+<meta property="og:type" content="website">
+<meta property="og:title" content="여수·순천·광양 가게 홍보 제작 &amp; 광고 세팅 | 오오라이 홍보제작">
+<meta property="og:description" content="홍보물 제작 3만 원 · 제작+광고 세팅 대행 5만 원 · 월 정기 관리 12만 원. 여수·순천·광양 사장님, 카카오톡으로 문의하세요.">
+<meta property="og:locale" content="ko_KR">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23F26B1D'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-size='34' font-weight='700' fill='%23ffffff' font-family='sans-serif'%3E%ED%99%8D%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#FFF6EC;
+    --bg-soft:#FFF1E2;
+    --card:#FFFFFF;
+    --ink:#241D17;
+    --ink-soft:#5C5148;
+    --ink-mute:#8B7E73;
+    --line:#F0E1D2;
+    --accent:#F26B1D;
+    --accent-deep:#D9560C;
+    --accent-soft:#FFE7D3;
+    --radius:22px;
+    --shadow:0 10px 30px rgba(84, 52, 20, .08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",system-ui,-apple-system,sans-serif;
+    font-size:17px;
+    line-height:1.65;
+    word-break:keep-all;
+    overflow-wrap:anywhere;
+  }
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+
+  /* Header */
+  header.top{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,246,236,.88);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .top-inner{
+    max-width:960px;margin:0 auto;padding:12px 20px;
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+  }
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+  .brand-mark{
+    width:36px;height:36px;border-radius:11px;flex:0 0 auto;
+    background:var(--accent);color:#fff;font-weight:800;font-size:17px;
+    display:grid;place-items:center;letter-spacing:-.5px;
+  }
+  .brand-name{font-weight:800;font-size:16px;letter-spacing:-.02em;white-space:nowrap}
+  .brand-sub{display:block;font-size:12px;font-weight:500;color:var(--ink-mute);line-height:1.2;letter-spacing:0}
+  .top-cta{
+    flex:0 0 auto;text-decoration:none;background:var(--ink);color:#fff;
+    font-size:14px;font-weight:700;padding:10px 16px;border-radius:999px;
+    white-space:nowrap;transition:transform .15s ease, background .15s ease;
+  }
+  .top-cta:hover{background:var(--accent-deep);transform:translateY(-1px)}
+
+  /* Hero */
+  .hero{padding:52px 0 28px;position:relative;overflow:hidden}
+  .hero::before{
+    content:"";position:absolute;width:360px;height:360px;border-radius:50%;
+    background:radial-gradient(circle at center, #FFDFC2 0%, rgba(255,223,194,0) 70%);
+    top:-160px;right:-120px;pointer-events:none;
+  }
+  .badge{
+    display:inline-flex;align-items:center;gap:6px;
+    background:var(--accent);color:#fff;font-weight:700;font-size:14px;
+    padding:7px 16px;border-radius:999px;letter-spacing:-.01em;
+  }
+  .hero h1{
+    font-size:clamp(28px, 5.4vw, 46px);
+    line-height:1.28;letter-spacing:-.035em;font-weight:800;
+    margin:18px 0 16px;
+  }
+  .hero h1 .hl{
+    background:linear-gradient(transparent 62%, var(--accent-soft) 62%);
+    padding:0 2px;
+  }
+  .hero p.lead{
+    font-size:clamp(16px, 2.2vw, 19px);
+    color:var(--ink-soft);margin:0 0 28px;max-width:640px;
+  }
+  .btns{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    text-decoration:none;font-weight:800;font-size:17px;
+    padding:16px 26px;border-radius:16px;letter-spacing:-.01em;
+    transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-primary{
+    background:var(--accent);color:#fff;
+    box-shadow:0 10px 22px rgba(242,107,29,.30);
+  }
+  .btn-primary:hover{background:var(--accent-deep);transform:translateY(-2px)}
+  .btn-ghost{
+    background:#fff;color:var(--ink);border:1.5px solid var(--line);
+  }
+  .btn-ghost:hover{border-color:var(--accent);color:var(--accent-deep)}
+  .btn-block{width:100%;max-width:420px}
+  .hero-points{
+    display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;
+    padding:0;margin:24px 0 0;font-size:14px;color:var(--ink-soft);font-weight:600;
+  }
+  .hero-points li{display:flex;align-items:center;gap:6px}
+  .hero-points li::before{content:"✓";color:var(--accent);font-weight:900}
+
+  /* Sections */
+  section{padding:42px 0}
+  .sec-label{
+    display:inline-block;font-size:14px;font-weight:800;color:var(--accent-deep);
+    letter-spacing:.02em;margin:0 0 6px;
+  }
+  h2{
+    font-size:clamp(23px, 3.6vw, 32px);line-height:1.3;letter-spacing:-.03em;
+    font-weight:800;margin:0 0 10px;
+  }
+  .sec-desc{color:var(--ink-soft);margin:0 0 26px;font-size:16px}
+
+  /* Concern cards */
+  .concerns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .concern{
+    background:var(--card);border:1px solid var(--line);border-radius:18px;
+    padding:20px 20px 18px;box-shadow:var(--shadow);
+  }
+  .concern .emoji{font-size:26px;line-height:1;margin-bottom:10px;display:block}
+  .concern b{display:block;font-size:17px;letter-spacing:-.02em;margin-bottom:4px}
+  .concern span{font-size:14.5px;color:var(--ink-soft);line-height:1.55;display:block}
+
+  /* Pricing */
+  .plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
+  .plan{
+    position:relative;background:var(--card);border:1px solid var(--line);
+    border-radius:var(--radius);padding:26px 22px 24px;display:flex;flex-direction:column;
+    box-shadow:var(--shadow);
+  }
+  .plan.featured{
+    border:2px solid var(--accent);
+    background:linear-gradient(180deg,#FFFDFB 0%,#FFF4E9 100%);
+    box-shadow:0 16px 36px rgba(242,107,29,.18);
+  }
+  .plan-tag{
+    position:absolute;top:-13px;left:22px;
+    background:var(--accent);color:#fff;font-size:13px;font-weight:800;
+    padding:4px 12px;border-radius:999px;letter-spacing:.01em;
+  }
+  .plan-name{font-size:18px;font-weight:800;letter-spacing:-.02em;margin:0 0 2px}
+  .plan-sub{font-size:13.5px;color:var(--ink-mute);margin:0 0 14px;font-weight:600}
+  .price{display:flex;align-items:baseline;gap:4px;margin:0 0 16px}
+  .price .num{font-size:36px;font-weight:900;letter-spacing:-.03em;line-height:1}
+  .price .unit{font-size:15px;font-weight:700;color:var(--ink-soft)}
+  .plan.featured .price .num{color:var(--accent-deep)}
+  .plan ul{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:8px}
+  .plan li{
+    position:relative;padding-left:22px;font-size:14.5px;line-height:1.55;color:var(--ink-soft);
+  }
+  .plan li::before{
+    content:"";position:absolute;left:0;top:7px;width:12px;height:12px;border-radius:50%;
+    background:var(--accent-soft);
+    box-shadow:inset 0 0 0 3px var(--accent);
+  }
+  .plan .spacer{flex:1}
+  .plan .btn{font-size:15.5px;padding:13px 16px;border-radius:13px}
+  .note{
+    margin:18px 0 0;background:#FFF9F2;border:1px dashed #EBCFB4;border-radius:14px;
+    padding:14px 18px;font-size:14.5px;color:var(--ink-soft);display:flex;gap:10px;align-items:flex-start;
+  }
+  .note .ico{flex:0 0 auto;font-size:17px;line-height:1.4}
+  .note b{color:var(--ink)}
+
+  /* Steps */
+  .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;list-style:none;padding:0;margin:0}
+  .step{
+    background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 18px;
+    box-shadow:var(--shadow);position:relative;
+  }
+  .step .n{
+    display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;
+    background:var(--ink);color:#fff;font-weight:800;font-size:14px;margin-bottom:10px;
+  }
+  .step b{display:block;font-size:16px;letter-spacing:-.02em;margin-bottom:4px}
+  .step span{display:block;font-size:14px;color:var(--ink-soft);line-height:1.55}
+
+  /* FAQ */
+  .faq{display:grid;gap:10px}
+  details{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 18px;
+    box-shadow:0 4px 14px rgba(84,52,20,.05);
+  }
+  summary{
+    list-style:none;cursor:pointer;padding:17px 30px 17px 0;font-weight:800;font-size:16px;
+    letter-spacing:-.015em;position:relative;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{
+    content:"+";position:absolute;right:2px;top:50%;transform:translateY(-50%);
+    font-size:22px;font-weight:500;color:var(--accent);line-height:1;
+  }
+  details[open] summary::after{content:"−"}
+  details .answer{padding:0 0 18px;font-size:15px;color:var(--ink-soft);line-height:1.65;border-top:1px solid var(--line);padding-top:14px}
+  details .answer p{margin:0 0 6px}
+  details .answer p:last-child{margin-bottom:0}
+
+  /* CTA band */
+  .cta-band{
+    background:var(--ink);color:#fff;border-radius:26px;padding:38px 26px;text-align:center;
+    background-image:radial-gradient(circle at 15% 0%, rgba(242,107,29,.45), transparent 45%);
+  }
+  .cta-band h2{color:#fff;margin-bottom:8px}
+  .cta-band p{color:#D9CFC6;margin:0 auto 22px;max-width:520px;font-size:15.5px}
+  .cta-band .btn-primary{box-shadow:none}
+  .cta-band small{display:block;margin-top:14px;color:#A99C90;font-size:13px}
+
+  /* Footer */
+  footer{padding:28px 0 46px;color:var(--ink-mute);font-size:13px;line-height:1.7}
+  footer .foot-brand{font-weight:800;color:var(--ink);font-size:14.5px;margin-bottom:4px}
+  footer p{margin:4px 0}
+
+  /* Mobile sticky CTA */
+  .mobile-bar{
+    display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;
+    padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+    background:rgba(255,255,255,.94);backdrop-filter:blur(10px);
+    border-top:1px solid var(--line);
+  }
+  .mobile-bar a{
+    display:flex;align-items:center;justify-content:center;gap:8px;width:100%;
+    background:var(--accent);color:#fff;text-decoration:none;
+    font-weight:800;font-size:16.5px;padding:15px 16px;border-radius:14px;
+  }
+
+  @media (max-width: 820px){
+    .plans{grid-template-columns:1fr;gap:20px}
+    .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .plan.featured{order:-1}
+  }
+  @media (max-width: 560px){
+    body{padding-bottom:78px}
+    .mobile-bar{display:block}
+    .hero{padding:34px 0 14px}
+    .hero .btn-ghost{display:none}
+    .hero .btn-primary{width:100%}
+    .top-cta{display:none}
+    .concerns{grid-template-columns:1fr}
+    section{padding:34px 0}
+    .cta-band{padding:32px 20px;border-radius:22px}
+    .cta-band .btn-primary{width:100%}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *{transition:none !important}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="#top" aria-label="오오라이 홍보제작 홈으로">
+      <span class="brand-mark" aria-hidden="true">홍</span>
+      <span>
+        <span class="brand-name">오오라이 홍보제작</span>
+        <span class="brand-sub">여수 · 순천 · 광양 사장님 홍보 도우미</span>
+      </span>
+    </a>
+    <a class="top-cta" href="https://open.kakao.com/o/syxqsn2i" target="_blank" rel="noopener noreferrer">카카오톡 문의</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero wrap" aria-labelledby="hero-title">
+    <span class="badge">여수 · 순천 · 광양 소상공인 · 자영업자</span>
+    <h1 id="hero-title">가게 홍보, <span class="hl">한 번에 도와드려요</span>.</h1>
+    <p class="lead">
+      여수·순천·광양 사장님을 위해 <strong>홍보 이미지(카드뉴스)</strong>와 <strong>쇼츠 영상</strong>을 만들고,
+      제목·문구부터 동네 광고 세팅까지 <strong>매장에 맞게</strong> 준비해 드립니다.
+      어렵게만 느껴졌던 가게 홍보, 카카오톡으로 편하게 상담해 보세요.
+    </p>
+    <div class="btns">
+      <a class="btn btn-primary" href="https://open.kakao.com/o/syxqsn2i" target="_blank" rel="noopener noreferrer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3C6.9 3 2.8 6.1 2.8 10c0 2.5 1.6 4.7 4.1 6.1-.2 1-.8 2.6-.9 3-.1.5.2.6.5.4.3-.2 3-2 3.6-2.4.6.1 1.2.1 1.9.1 5.1 0 9.2-3.1 9.2-7.1S17.1 3 12 3Z" fill="currentColor"/></svg>
+        카카오톡으로 문의하기
+      </a>
+      <a class="btn btn-ghost" href="#pricing">비용 안내 보기</a>
+    </div>
+    <ul class="hero-points">
+      <li>카카오톡 오픈채팅 상담</li>
+      <li>지역 밀착 제작</li>
+      <li>광고비는 사장님 계정에서 원하시는 만큼만</li>
+    </ul>
+  </section>
+
+  <section class="wrap" aria-labelledby="concern-title">
+    <span class="sec-label">이런 고민 있으세요?</span>
+    <h2 id="concern-title">사장님, 홍보 때문에 이런 적 없으세요?</h2>
+    <p class="sec-desc">동네 사장님들이 자주 겪는 고민을 하나씩 풀어 드릴게요.</p>
+    <div class="concerns">
+      <div class="concern">
+        <span class="emoji" aria-hidden="true">📷</span>
+        <b>“뭘 올려야 할지 막막해요”</b>
+        <span>가게 사진은 많은데, 어떻게 다듬어 어떤 문구로 올려야 할지 모르겠어요.</span>
+      </div>
+      <div class="concern">
+        <span class="emoji" aria-hidden="true">🎬</span>
+        <b>“숏폼 영상은 엄두가 안 나요”</b>
+        <span>요즘은 짧은 영상이 잘 통한다는데, 편집은 어렵고 시간은 없어요.</span>
+      </div>
+      <div class="concern">
+        <span class="emoji" aria-hidden="true">📣</span>
+        <b>“광고는 처음이라 어려워요”</b>
+        <span>동네 광고를 써 보고 싶은데, 계정 세팅부터가 헷갈려요.</span>
+      </div>
+      <div class="concern">
+        <span class="emoji" aria-hidden="true">📅</span>
+        <b>“행사·신메뉴마다 새로 만들어야 해요”</b>
+        <span>매주 바뀌는 소식을 계속 손보기엔 매장 일만 해도 벅차요.</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="wrap" aria-labelledby="pricing-title">
+    <span class="sec-label">제공 서비스 및 비용</span>
+    <h2 id="pricing-title">사장님 상황에 맞게 고르세요</h2>
+    <p class="sec-desc">필요한 만큼만, 부담 없는 비용으로 시작해 보세요.</p>
+
+    <div class="plans">
+      <article class="plan">
+        <h3 class="plan-name">홍보물 제작 패키지</h3>
+        <p class="plan-sub">직접 올려 보시고 싶다면</p>
+        <div class="price"><span class="num">3만</span><span class="unit">원</span></div>
+        <ul>
+          <li>당근 규격에 맞춘 홍보 이미지(카드뉴스)·쇼츠 영상</li>
+          <li>제목·문구 제작</li>
+          <li>직접 올리는 방법 안내</li>
+        </ul>
+        <div class="spacer"></div>
+        <a class="btn btn-ghost btn-block" href="https://open.kakao.com/o/syxqsn2i" target="_blank" rel="noopener noreferrer">이 패키지 문의하기</a>
+      </article>
+
+      <article class="plan featured">
+        <span class="plan-tag">많이 찾는 상품</span>
+        <h3 class="plan-name">제작 + 광고 세팅 대행</h3>
+        <p class="plan-sub">등록까지 한 번에 맡기고 싶다면</p>
+        <div class="price"><span class="num">5만</span><span class="unit">원</span></div>
+        <ul>
+          <li>홍보물 제작 패키지 포함</li>
+          <li>당근 광고계정 운영자 권한으로</li>
+          <li>실제 광고 등록까지 대신 진행</li>
+        </ul>
+        <div class="spacer"></div>
+        <a class="btn btn-primary btn-block" href="https://open.kakao.com/o/syxqsn2i" target="_blank" rel="noopener noreferrer">이 패키지 문의하기</a>
+      </article>
+
+      <article class="plan">
+        <h3 class="plan-name">월 정기 관리</h3>
+        <p class="plan-sub">주 1회 · 월 4회</p>
+        <div class="price"><span class="num">12만</span><span class="unit">원 / 월</span></div>
+        <ul>
+          <li>매주 행사·신메뉴에 맞춰 새 홍보물 제작</li>
+          <li>광고 교체·관리</li>
+          <li>꾸준히 가게 소식을 알리고 싶다면</li>
+        </ul>
+        <div class="spacer"></div>
+        <a class="btn btn-ghost btn-block" href="https://open.kakao.com/o/syxqsn2i" target="_blank" rel="noopener noreferrer">이 패키지 문의하기</a>
+      </article>
+    </div>
+
+    <p class="note">
+      <span class="ico" aria-hidden="true">💡</span>
+      <span><b>당근 광고비는 별도입니다.</b> 사장님 계정에서 원하시는 만큼만 충전하시면 되고, 저희는 광고비를 따로 받지 않습니다.</span>
+    </p>
+  </section>
+
+  <section class="wrap" aria-labelledby="steps-title">
+    <span class="sec-label">진행 과정</span>
+    <h2 id="steps-title">이렇게 진행돼요</h2>
+    <p class="sec-desc">상담부터 완성까지, 복잡하지 않게 안내해 드립니다.</p>
+    <ol class="steps">
+      <li class="step">
+        <span class="n">1</span>
+        <b>카카오톡 상담</b>
+        <span>업종, 가게 위치, 알리고 싶은 내용을 편하게 남겨 주세요.</span>
+      </li>
+      <li class="step">
+        <span class="n">2</span>
+        <b>구성·시안 확인</b>
+        <span>원하시는 분위기와 문구를 맞춰 시안을 보여 드려요.</span>
+      </li>
+      <li class="step">
+        <span class="n">3</span>
+        <b>홍보물 완성</b>
+        <span>카드뉴스 이미지와 쇼츠 영상, 제목·문구를 완성해 드려요.</span>
+      </li>
+      <li class="step">
+        <span class="n">4</span>
+        <b>안내 또는 세팅 대행</b>
+        <span>직접 올리는 방법을 안내하거나, 광고 등록까지 대신 진행해요.</span>
+      </li>
+    </ol>
+  </section>
+
+  <section class="wrap" aria-labelledby="faq-title">
+    <span class="sec-label">자주 묻는 질문</span>
+    <h2 id="faq-title">궁금한 점 먼저 확인하세요</h2>
+    <div class="faq">
+      <details>
+        <summary>광고비는 얼마나 드나요?</summary>
+        <div class="answer">
+          <p>당근 광고비는 <strong>별도</strong>입니다. 사장님 계정에서 원하시는 만큼만 충전하시면 되고, 제작·세팅 비용에는 광고비가 포함되지 않습니다.</p>
+        </div>
+      </details>
+      <details>
+        <summary>어느 지역에서 도와드리나요?</summary>
+        <div class="answer">
+          <p>전남 <strong>여수시 · 순천시 · 광양시</strong> 사장님을 중심으로 도와드리고 있습니다. 다른 지역은 상담 때 가능 여부를 안내해 드려요.</p>
+        </div>
+      </details>
+      <details>
+        <summary>당근 광고 세팅 대행은 어떻게 진행되나요?</summary>
+        <div class="answer">
+          <p>사장님의 당근 비즈니스 광고계정에 <strong>운영자 권한</strong>으로 초대되면, 홍보물 제작부터 실제 광고 등록·세팅까지 대신 진행합니다. 계정 초대 방법도 상담 때 하나씩 안내해 드려요.</p>
+        </div>
+      </details>
+      <details>
+        <summary>어떤 자료를 준비해야 하나요?</summary>
+        <div class="answer">
+          <p>가게 사진 3~5장과 알리고 싶은 내용(메뉴, 가격, 행사 일정 등)을 준비해 주시면 좋아요. 사진이 부족해도 상담 때 함께 방법을 찾아 드립니다.</p>
+        </div>
+      </details>
+      <details>
+        <summary>수정은 몇 번까지 되나요?</summary>
+        <div class="answer">
+          <p>시안 확인 단계에서 간단한 수정을 도와드려요. 자세한 범위는 상담 때 안내해 드립니다.</p>
+        </div>
+      </details>
+      <details>
+        <summary>상담은 어떻게 하나요?</summary>
+        <div class="answer">
+          <p>아래 <strong>카카오톡 오픈채팅</strong> 버튼으로 들어오셔서 업종과 원하시는 내용을 남겨 주세요. 확인 후 순서대로 답변드립니다.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="wrap" aria-labelledby="cta-title">
+    <div class="cta-band">
+      <h2 id="cta-title">여수·순천·광양 사장님, 지금 상담해 보세요</h2>
+      <p>가게 이름과 업종만 알려 주셔도 어떤 홍보물이 맞을지 바로 안내해 드려요.</p>
+      <a class="btn btn-primary" href="https://open.kakao.com/o/syxqsn2i" target="_blank" rel="noopener noreferrer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3C6.9 3 2.8 6.1 2.8 10c0 2.5 1.6 4.7 4.1 6.1-.2 1-.8 2.6-.9 3-.1.5.2.6.5.4.3-.2 3-2 3.6-2.4.6.1 1.2.1 1.9.1 5.1 0 9.2-3.1 9.2-7.1S17.1 3 12 3Z" fill="currentColor"/></svg>
+        카카오톡으로 문의하기
+      </a>
+      <small>문의는 카카오톡 오픈채팅으로만 받습니다.</small>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-brand">오오라이 홍보제작</div>
+    <p>전남 여수시 · 순천시 · 광양시 소상공인·자영업자 가게 홍보 제작 및 광고 세팅 도우미</p>
+    <p>본 페이지는 당근(daangn)과 공식 제휴 관계가 없으며, 당근이 운영하거나 보증하는 서비스가 아닙니다.</p>
+    <p>© 2026 오오라이 홍보제작</p>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a href="https://open.kakao.com/o/syxqsn2i" target="_blank" rel="noopener noreferrer">카카오톡으로 문의하기</a>
+</div>
+
+</body>
+</html>
