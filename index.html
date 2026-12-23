@@ -73,7 +73,8 @@
     box-shadow:0 6px 14px rgba(29,92,229,.28);
   }
   .brand-name{display:block;font-weight:800;font-size:17px;letter-spacing:-.02em;white-space:nowrap;color:var(--navy)}
-  .brand-sub{display:block;font-size:12px;font-weight:600;color:var(--mute);line-height:1.25;letter-spacing:0}
+  .brand-sub{display:block;font-size:12px;font-weight:600;color:var(--mute);line-height:1.25;letter-spacing:0;white-space:nowrap}
+  .bs-short{display:none}
   .top-phone{
     flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;text-decoration:none;
     background:var(--blue);color:#fff;font-size:15px;font-weight:800;
@@ -368,6 +369,8 @@
     .brand-mark{width:36px;height:36px;border-radius:11px;font-size:16px}
     .brand-name{font-size:15.5px}
     .brand-sub{font-size:11px}
+    .bs-full{display:none}
+    .bs-short{display:inline}
     .top-phone{padding:9px 13px;font-size:14px;border-radius:11px}
     .top-phone svg{width:16px;height:16px}
     .hero-grid{padding:40px 0 46px;gap:28px}
@@ -411,7 +414,7 @@
       <span class="brand-mark" aria-hidden="true">홍</span>
       <span>
         <span class="brand-name">오오라이 홍보제작</span>
-        <span class="brand-sub">여수 · 순천 · 광양 당근 가게 홍보 도우미</span>
+        <span class="brand-sub"><span class="bs-full">여수 · 순천 · 광양 당근 가게 홍보 도우미</span><span class="bs-short">여수·순천·광양 홍보 도우미</span></span>
       </span>
     </a>
     <a class="top-phone" href="tel:01058032414" aria-label="전화 문의 010-5803-2414">
